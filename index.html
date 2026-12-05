@@ -2,843 +2,467 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Rahul Das — Physics</title>
-  <meta name="description" content="Rahul Das — Physics undergraduate. Research interests: atomic physics, quantum mechanics, laser cooling, computational simulation. CV and projects.">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Rahul Das | Atomic and molecular physics</title>
+  <meta name="description" content="Rahul Das, physics researcher in atomic, molecular and optical physics: relativistic atomic structure, electron–atom collisions, collisional–radiative modelling, cold molecules and molecular beams. CV, publications and projects.">
   <meta name="author" content="Rahul Das">
+  <meta name="theme-color" content="#0a0f1c">
 
-  <!-- Open Graph for nicer previews when sharing -->
-  <meta property="og:title" content="Rahul Das — Physics">
-  <meta property="og:description" content="Research: atomic physics, quantum mechanics, laser cooling, computational simulations.">
+  <!-- Open Graph: nicer previews when the link is shared -->
+  <meta property="og:title" content="Rahul Das | Atomic and molecular physics">
+  <meta property="og:description" content="Relativistic atomic structure, electron–atom collisions, cold molecules and molecular beams.">
   <meta property="og:type" content="website">
-  <!-- If you upload a preview image, update the URL below -->
+  <meta property="og:url" content="https://rahul20221111-ship-it.github.io/">
+  <!-- If you upload a preview image (1200×630 works best), uncomment and update: -->
   <!-- <meta property="og:image" content="https://rahul20221111-ship-it.github.io/profile.jpg"> -->
 
-  <style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0f1c'/%3E%3Cpath d='M10 22 22 10M15 10h7v7' fill='none' stroke='%23a48cff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='10' cy='22' r='2.6' fill='%23e7eaf1'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cmu-serif-500-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/physics.js"></script>
+  <script defer src="assets/site.js"></script>
 
-footer .small {
-  color: white !important;
-}
-
-/* BACK TO TOP BUTTON */
-#backToTop {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-
-  padding: 10px 14px;
-  font-size: 14px;
-  cursor: pointer;
-
-  border: none;
-  border-radius: 6px;
-  background-color: #007bff;
-  color: white;
-
-  display: none;
-  z-index: 1000;
-}
-
-
-
-.btn-nextpage {
-  position: relative;           /* IMPORTANT — keeps shine inside the button */
-  display:inline-block;
-  padding:8px 16px;
-  font-size:13px;
-  font-weight:600;
-  text-decoration:none;
-  color:white;
-  background: linear-gradient(135deg, #0b63ff, #4b9dff);
-  border-radius:10px;
-  border:1px solid rgba(255,255,255,0.25);
-  box-shadow:0 2px 6px rgba(0,0,0,0.15);
-  transition:0.25s ease;
-  overflow:hidden;              /* Prevent shine leaking */
-}
-
-.btn-nextpage:hover {
-  background: linear-gradient(135deg, #2e7dff, #66adff);
-  box-shadow:0 4px 12px rgba(11,99,255,0.35);
-  transform:translateY(-2px);
-}
-
-.btn-nextpage::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  border-radius:10px;
-  background: linear-gradient(
-    rgba(255,255,255,0.18),
-    transparent 60%
-  );
-  pointer-events:none;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-.inline-list {
-  list-style-type: disc;
-  padding-left: 20px;
-}
-
-.inline-list li {
-  display: inline-block;
-  margin-right: 20px;
-}
-:root{
-  --max-width: 900px;
-
-  /* Accent (link/buttons) */
-  --accent: #0b63ff;
-
-  /* Muted text */
-  --muted: #444444;
-
-  /* Medium grey background */
-
-  /* White cards */
-  --card: #ffffff;
-
-  --radius: 12px;
-
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-
-  /* Global text color */
-  color: #000000;  /* <-- BLACK TEXT */
-}
-
-.full-section{
-  width:100%;
-  background:#ffffff;
-  margin-top:28px;
-  padding:48px 20px;
-}
-
-.full-section-inner{
-  max-width:var(--max-width);
-  margin:0 auto;
-}
-
-
-    html,body{height:100%;}
-    body{
-      margin:0;
-      background:var(--bg);
-      display:flex;
-      align-items:flex-start;
-      justify-content:center;
-      padding:28px;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-
-background-image: url('Website_Wallpaper.png');
-background-size: cover;
-background-repeat: no-repeat;
-background-position: center;
-background-attachment: fixed;   /* this stops scrolling */
-    }
-
-    .container{
-      width:100%;
-      max-width:var(--max-width);
-    }
-
-    header{
-      display:flex;
-      gap:20px;
-      align-items:center;
-      background:var(--card);
-      padding:20px;
-      border-radius:var(--radius);
-      box-shadow:0 6px 18px rgba(15,20,30,0.06);
-    }
-
-    .avatar{
-      width:92px;
-      height:92px;
-      border-radius:8px;
-      object-fit:cover;
-      border:2px solid rgba(11,99,255,0.06);
-      background:#e9eefc;
-      flex-shrink:0;
-    }
-
-    .title{
-      display:flex;
-      flex-direction:column;
-      gap:6px;
-    }
-    .title h1{
-      margin:0;
-      font-size:20px;
-      letter-spacing:0.2px;
-    }
-    .title p{
-      margin:0;
-      color:var(--muted);
-      font-size:14px;
-    }
-
-    nav.topnav{
-      margin-top:16px;
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-    .btn{
-      display:inline-block;
-      padding:8px 12px;
-      font-size:13px;
-      border-radius:8px;
-      text-decoration:none;
-      color:var(--accent);
-      border:1px solid rgba(11,99,255,0.12);
-      background:transparent;
-    }
-
-    main{
-      margin-top:18px;
-      display:grid;
-      grid-template-columns: 1fr 300px;
-      gap:20px;
-    }
-
-    @media (max-width:880px){
-      main{ grid-template-columns: 1fr; }
-      .rightcol{ order: -1; }
-    }
-
-    .card{
-      background:var(--card);
-      padding:18px;
-      border-radius:12px;
-      box-shadow:0 6px 18px rgba(15,20,30,0.04);
-    }
-
-    h2{ margin:0 0 12px 0; font-size:18px; }
-    p{ color:var(--muted); margin:0 0 12px 0; line-height:1.5; }
-    ul{ margin:0 0 12px 1rem; color:var(--muted); }
-    .muted{ color:var(--muted); font-size:14px; }
-
-    .project{
-      margin-bottom:12px;
-      padding-bottom:10px;
-      border-bottom:1px dashed rgba(0,0,0,0.04);
-    }
-    .project a{ color:var(--accent); text-decoration:none; font-weight:600; }
-    .small{ font-size:13px; color:var(--muted); }
-
-    .contact-list{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; }
-    .contact-list a{ color:var(--accent); text-decoration:none; word-break:break-all; }
-
-    footer{
-      margin-top:18px;
-      color:var(--muted);
-      font-size:13px;
-      text-align:center;
-    }
-
-    /* subtle divider for sections */
-    .divider{ height:1px; background:linear-gradient(90deg, transparent, rgba(0,0,0,0.04), transparent); margin:14px 0; border-radius:2px; }
-  </style>
+  <!-- Structured data: helps Google show your name, affiliation and profiles correctly -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rahul Das",
+    "url": "https://rahul20221111-ship-it.github.io/",
+    "email": "mailto:rahul_20221111@students.iisertirupati.ac.in",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Science Education and Research (IISER) Tirupati" },
+    "knowsAbout": ["Atomic physics", "Molecular physics", "Relativistic atomic structure", "Electron–atom collisions", "Collisional–radiative modelling", "Cold molecules", "Molecular beams"],
+    "sameAs": [
+      "https://orcid.org/0009-0001-7070-9029",
+      "https://scholar.google.com/citations?user=RLBk-zsAAAAJ",
+      "https://www.researchgate.net/profile/Rahul-Das-52",
+      "https://github.com/rahul20221111-ship-it"
+    ]
+  }
+  </script>
 </head>
 
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
 
-<body>
+<!-- Wallpaper. A portrait version (for phones) is used automatically if you upload one with the name in data-portrait. -->
+<div class="wallpaper" aria-hidden="true">
+  <div class="wallpaper__img" style="background-image:url('Website_Wallpaper.png')" data-landscape="Website_Wallpaper.png" data-portrait="Website_Wallpaper_mobile.png"></div>
+</div>
 
+<!-- Google Translate engine (hidden; the language button in the top bar drives it) -->
 <div id="google_translate_element"></div>
 
-<style>
-#google_translate_element {
-  position: fixed;
-  top: 15px;
-  right: 15px;
-  z-index: 999999 !important;
-  background: white;
-  padding: 6px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-}
-</style>
-
-<script type="text/javascript">
-function googleTranslateElementInit() {
-  new google.translate.TranslateElement(
-    {
-      pageLanguage: 'en',
-      includedLanguages: 'zh-CN,hi,de,iw,ru,en',
-      autoDisplay: false
-    },
-    'google_translate_element'
-  );
-}
-</script>
-
-<script
-src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
-</script>
-
-<div class="container">
-
-    <header>
-      <!-- Replace profile.jpg with the filename you upload to the repo (or remove <img> if you don't want an image) -->
-      <img src="profile.jpg" alt="Rahul Das" class="avatar" onerror="this.style.display='none'">
-      <div class="title">
-        <h1>Rahul Das</h1>
-        <p>Researcher in Atomic and Molecular Physics.
-        </p>
-<nav class="topnav" style="
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:10px;
-">
-
-  <!-- FIRST LINE: all buttons in one row -->
-  <div style="
-    display:flex;
-    flex-wrap:nowrap;
-    justify-content:center;
-    gap:8px;
-    width:100%;
-  ">
-    <a class="btn" href="#projects">Selected Projects</a>
-    <a class="btn" href="#Research Reports and Pre-prints">Research Reports and Pre-prints</a>
-    <a class="btn" href="#cv">CV</a>
-    <a class="btn" href="#contact">Contact</a>
-    <a class="btn" href="#Quick Info">Quick Info</a>
-    <a class="btn" href="#List Of Courses">List Of Courses</a>
-    <a class="btn" href="#Review and Scholarly Contributions">Review and Scholarly Contributions</a>
-    <a class="btn" href="#Publications/ Under Review">Publications/ Under Review</a>
-  </div>
-
-  <!-- SECOND LINE: Research Page -->
-  <div style="display:flex; justify-content:center;">
-    <a class="btn-nextpage" href="Next_Page.html">Research Page →</a>
-  </div>
-
-</nav>
-
-
-
-<!-- SEARCH BAR -->
-
-
-<div style="
-  margin-top:16px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:8px;
-  flex-wrap:wrap;
-">
-
-<input
-  type="text"
-  id="searchBox"
-  onkeydown="handleSearchKey(event)"
-    placeholder="Search website content..."
-    style="
-      width:260px;
-      padding:10px 14px;
-      border-radius:10px;
-      border:1px solid rgba(0,0,0,0.15);
-      font-size:14px;
-      outline:none;
-    "
-  >
-
-  <button class="btn" onclick="searchPage()">
-    Search
-  </button>
-
-  <button class="btn" onclick="nextMatch()">
-    Next
-  </button>
-
-  <span id="searchCount" class="small"></span>
-
-</div>
-
-
-
-
-      </div>
-    </header>
-
-    <main>
-      <!-- Left column: main content -->
-      <section>
-        <div id="about" class="card">
-          <h2>About</h2>
-          <p>
-            I am a physics student specializing in atomic, molecular, and optical physics. My work centers on theoretical, computational, and experimental approaches to understanding fundamental atomic processes and light–matter systems.
-          </p>
-
-<div class="divider"></div>
-
-<h2 id="research">Research Interests</h2>
-  <ul class="inline-list">
-    <li>Relativistic Atomic Structure</li>
-    <li>Electron–Atom Collision Dynamics</li>
-    <li>Collisional–Radiative Modelling</li>
-    <li>Plasma Spectroscopy &amp; Diagnostics</li>
-    <li>Cold Atoms &amp; Molecules</li>
-    <li>Molecular Beam Physics</li>
-    <li>Light–Matter Interactions</li>
-    <li>Atomic &amp; Molecular Data for Astrophysics</li>
-  </ul>
-        <div id="projects" class="card" style="margin-top:16px;">
-          <h2>Selected Projects</h2>
-<div class="project">
-  <a href="https://github.com/rahul20221111-ship-it/Maxwell_Boltmann_Simulation" 
-     target="_blank" rel="noopener">
-    Simulation of Ultracold Atoms in a Harmonic Trap Under Sudden Quenches
+<!-- ======================= Top bar ======================= -->
+<header class="nav">
+  <a class="nav__brand" href="index.html" translate="no" aria-label="Rahul Das, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 22 22 10M15 10h7v7" fill="none" stroke="#a48cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="22" r="2.6" fill="#e7eaf1"/></svg>
+    Rahul Das
   </a>
-  
-  <div class="small">
-    YouTube Video Animation: 
-    <a href="https://www.youtube.com/watch?v=VNcBVEtpqXA" target="_blank" rel="noopener">
-      YouTube Demonstration
-    </a>
-  </div>
-</div>
-
-
-        <div id="Research Reports and Pre-prints" class="card" style="margin-top:16px;">
-<h2>Research Reports and Pre-prints</h2>
-<p class="muted">Selected Reports</p>
-
-<div class="pub">
-  <p><strong>1. R. Das, K. Gope</strong>, 
-  <em>A Classical Perspective on Dissociative Electron Attachment in Ozone: Pedagogical Insights</em>, 
-  Zenodo Preprint, v1 (2025).<br>
-  DOI: <a href="https://doi.org/10.5281/zenodo.16575140" target="_blank">10.5281/zenodo.16575140</a>
-  </p>
-</div>
-
-<div class="pub">
-  <p><strong>2. R. Das, L. Khaykovich</strong>,
-  <em>Design and Characterization of Essential Components for a Magneto-Optical Trap</em>, 
-  Zenodo Preprint, v2 (2025).<br>
-  DOI: <a href="https://doi.org/10.5281/zenodo.16758110" target="_blank">10.5281/zenodo.16758110</a>
-  </p>
-</div>
-        </div>
-      </section>
-
-      <!-- Right column: CV + contact -->
-      <aside class="rightcol">
-        <div id="cv" class="card">
-          <h2>CV</h2>
-          <p class="muted">Download my academic CV (PDF):</p>
-          <!-- Upload cv.pdf to the repo root -->
-          <p><a class="btn" href="cv.pdf" target="_blank" rel="noopener">Download CV (cv.pdf)</a></p>
-        </div>
-
-        <div id="contact" class="card" style="margin-top:36px;">
-          <h2>Contact</h2>
-          <ul class="contact-list">
-            <!-- Replace with your email. Use the exact string you want visible. -->
-            <li><span class="small">Email:</span> <a href="mailto:rahul_20221111@students.iisertirupati.ac.in">rahul_20221111@students.iisertirupati.ac.in</a></li>
-
-            <!-- GitHub: link to your profile -->
-            <li><span class="small">GitHub:</span> <a href="https://github.com/rahul20221111-ship-it" target="_blank" rel="noopener">github.com/rahul20221111-ship-it</a></li>
-  
-        </div>
-
-        <div id="Quick Info" class="card" style="margin-top:41px;">
-          <h2>Quick Info</h2>
-<p class="muted">
-  ORCID ID: 
-  <a href="https://orcid.org/0009-0001-7070-9029" target="_blank">
-0009-0001-7070-9029
-  </a>
-</p>
-
-<p class="muted">
-  Google Scholar:
-  <a href="https://scholar.google.com/citations?user=RLBk-zsAAAAJ&hl=en&authuser=1" target="_blank">
-    Scholar Profile
-  </a>
-</p>
-
-<p class="muted">
-  ResearchGate:
-  <a href="https://www.researchgate.net/profile/Rahul-Das-52" target="_blank">
-    ResearchGate Profile
-  </a>
-</p>
-        </div>
-
-
-<aside class="rightcol">
-  <div id="List Of Courses" class="card" style="margin-top:48px;">
-    <section>
-      <h2>List Of Courses</h2>
-      <p class="muted">Download my list of courses (PDF):</p>
-
-      <p>
-        <a class="btn"
-           href="排序后的成绩单.pdf"
-           target="_blank"
-           rel="noopener">
-           Download List Of Courses
-        </a>
-      </p>
-  </div>
-
-      </aside>
-    </main>
-
-
-
-
-
-
-
-<section id="Review and Scholarly Contributions" style="margin-top:16px;">
-  <div class="card" style="
-      max-width:900px;
-      margin:0 auto;
-      border-radius:12px;
-      background:#ffffff;
-      padding:20px 24px;
-  ">
-
-    <h2 style="color:#800000; font-weight:600; margin-bottom:12px;">
-      <span style="
-        display:inline-block;
-        width:1em;
-        height:1.5pt;
-        background:#800000;
-        position:relative;
-        top:-0.3em;
-        margin-right:6px;
-      "></span>
-      Review and Scholarly Contributions
-    </h2>
-
-    <ul style="
-      list-style:none;
-      padding-left:2.7em;
-      margin:0;
-    ">
-
-      <li style="position:relative; line-height:1.6;">
-        <span style="
-          position:absolute;
-          left:-2em;
-          color:#800000;
-          font-weight:bold;
-        ">—</span>
-
-        <b>Editorial inconsistency identified in a standard quantum mechanics textbook</b> — 
-        Identified an additional multiplicative factor in the radial wavefunction expression 
-        for the hydrogen atom in the South Asia edition of <b> David J. Griffiths and 
-        Darrell F. Schroeter, <i>Introduction to Quantum Mechanics</i> </b>
-        (3rd ed., Cambridge University Press, 
-        ISBN: <a href="https://www.bookfinder.com/search/?isbn=9781108791106">
-        978-1-108-79110-6</a>). 
-        <b>The discrepancy has been formally acknowledged by the publisher and is being 
-        corrected in subsequent printings.</b>
-      </li>
-
-<li style="position:relative; line-height:1.6;">
-  <span style="
-    position:absolute;
-    left:-2em;
-    color:#800000;
-    font-weight:bold;
-  ">—</span>
-
-  <b>NIST ASD Correction:</b>
-  During relativistic structure calculations for Tc II, identified a LS
-  term-designation error in the
-  <a href="https://physics.nist.gov/asd" target="_blank">
-    <b>NIST Atomic Spectra Database</b>
-  </a>;
-  the correction was reviewed and accepted by
-  <a href="https://scholar.google.com/citations?user=rSymaggAAAAJ&hl=en" target="_blank">
-    <b>Dr. Yuri Ralchenko</b>
-  </a>
-  (NIST) for inclusion in a forthcoming database revision (2026).
-  <br>
-  <b><i>Reported: 28<sup>th</sup> June 2026; Accepted: 30<sup>th</sup> June 2026</i></b>
-</li>
-
-
-
+  <nav aria-label="Main">
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="Next_Page.html">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contributions">Contributions</a></li>
+      <li><a href="#contact">CV and contact</a></li>
     </ul>
-
+  </nav>
+  <div class="nav__tools">
+    <button class="tool-btn" type="button" data-open-palette aria-label="Search the site">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <span class="tool-btn__label">Search</span><kbd data-kbd-mod>Ctrl K</kbd>
+    </button>
+    <div class="lang">
+      <button class="tool-btn" type="button" data-lang-toggle aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/></svg>
+        <span data-lang-current translate="no">EN</span>
+      </button>
+      <ul class="lang__menu" id="lang-menu" role="menu" aria-label="Language" data-lang-list hidden></ul>
+    </div>
+    <button class="tool-btn nav__menu-btn" type="button" data-sheet-toggle aria-expanded="false" aria-controls="sheet" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
   </div>
-</section>
+  <span class="nav__progress" aria-hidden="true"></span>
+</header>
 
+<!-- Phone menu -->
+<div class="sheet" id="sheet" hidden>
+  <button class="tool-btn sheet__close" type="button" data-sheet-close aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <ul class="sheet__links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#now">Now</a></li>
+    <li><a href="#projects">Selected project</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#contributions">Contributions</a></li>
+    <li><a href="#contact">CV and contact</a></li>
+    <li><a href="Next_Page.html">Research projects</a></li>
+  </ul>
+  <ul class="sheet__foot" data-lang-list></ul>
+</div>
 
+<main id="main">
 
+  <!-- ======================= Hero: live spin lattice ======================= -->
+  <section class="hero hero--spins" id="top" data-spin-host aria-labelledby="hero-name">
+    <canvas class="hero__canvas" data-spin-field aria-hidden="true"></canvas>
+    <div class="hero__scrim" aria-hidden="true"></div>
 
-
-
-<section id="Publications/ Under Review" style="margin-top:16px;">
-  <div class="card" style="
-    max-width:900px;
-    margin:0 auto;
-    border-radius:12px;
-  ">
-    <section>
-      <h2>Publications/ Under Review</h2>
-        <p><strong>1. R. Das, I. Suresh, and R. K. Gangwar</strong>,
-  <em>Calculation of electron impact excitation cross sections and
-  collisional radiative modeling of singly ionized Technetium (Tc II) for astrophysical modeling & plasma
-  spectroscopy</em>
-</p>
-    </section>
-  </div>
-</section>
-
-
-
-
-
-<section id="acknowledgements" style="margin-top:16px;">
-  <div class="card" style="
-    max-width:900px;
-    margin:0 auto;
-    border-radius:12px;
-    text-align:center;
-  ">
-
-    <h2 style="
-      margin-bottom:24px;
-      color:#800000;
-      font-weight:600;
-    ">
-      With support from
-    </h2>
-
-    <div style="
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      gap:60px;
-      flex-wrap:wrap;
-    ">
-
-      <!-- IISER Tirupati Logo -->
-      <img 
-        src="IISER_Tirupati_logo.png"
-        alt="IISER Tirupati"
-        style="
-          height:95px;
-          width:auto;
-          object-fit:contain;
-        "
-      >
-
-      <!-- ISF Logo -->
-      <img 
-        src="ISF.jpg"
-        alt="Israel Science Foundation"
-        style="
-          height:85px;
-          width:auto;
-          object-fit:contain;
-        "
-      >
- <!-- ISF Logo -->
-      <img 
-        src="Alexander_Von_Humbolt.png"
-        alt="Alexander von Humboldt"
-        style="
-          height:85px;
-          width:auto;
-          object-fit:contain;
-        "
-      >
-
-
+    <div class="hero__inner">
+      <div class="hero__text">
+        <h1 class="hero__name" id="hero-name" translate="no">Rahul Das</h1>
+        <p class="hero__role">Researcher in atomic and molecular physics</p>
+        <p class="hero__aff">BS-MS Physics, IISER Tirupati<br>MS thesis at TU Dortmund University, Germany</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="Next_Page.html">See my research</a>
+          <a class="btn" href="cv.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+      <!-- Replace profile.jpg with your photo's file name (it hides itself if missing) -->
+      <img class="hero__photo" src="profile.jpg" alt="Rahul Das" width="168" height="168" onerror="this.remove()">
     </div>
 
-  </div>
-</section>
+    <div class="figbar">
+      <div class="figbar__inner">
+        <p class="caption"><b>Fig. 1.</b> Classical spins on a lattice, evolving under the Landau–Lifshitz–Gilbert equation. The local field points toward <span class="for-mouse">your cursor; click</span><span class="for-touch">where you tap; tap</span> anywhere to send an inversion (π) pulse across the lattice.</p>
+        <div class="readout" translate="no">
+          <canvas class="bloch" width="52" height="52" aria-hidden="true"></canvas>
+          <span class="readout__item">⟨S<sub>z</sub>⟩ = <output data-ro="sz">+0.00</output></span>
+          <span class="readout__item">alignment = <output data-ro="order">0.00</output></span>
+          <button class="chip-btn" type="button" data-pulse>Send π pulse</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- ======================= About ======================= -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="about-title">About</h2>
+      </div>
+      <div>
+        <p class="lede">I am a physics student specializing in atomic, molecular, and optical physics. My work centers on theoretical, computational, and experimental approaches to understanding fundamental atomic processes and light–matter systems.</p>
 
+        <div class="interests" id="interests">
+          <div>
+            <h3>Atomic structure, collisions and plasmas</h3>
+            <ul>
+              <li>Relativistic atomic structure</li>
+              <li>Electron–atom collision dynamics</li>
+              <li>Collisional–radiative modelling</li>
+              <li>Plasma spectroscopy &amp; diagnostics</li>
+              <li>Atomic &amp; molecular data for astrophysics</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Cold atoms, molecules and light</h3>
+            <ul>
+              <li>Cold atoms &amp; molecules</li>
+              <li>Molecular beam physics</li>
+              <li>Light–matter interactions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- ======================= Now ======================= -->
+  <section class="section" id="now" aria-labelledby="now-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="now-title">Now</h2>
+      </div>
+      <div>
+        <ol class="positions" reversed>
+          <li class="position">
+            <p class="position__when">2026 – present</p>
+            <div>
+              <h3 class="position__title">2D laser collimation of an NH molecular beam</h3>
+              <p class="position__org">MS thesis, TU Dortmund University, Germany</p>
+              <p class="position__desc">With Prof. Dr. Edvardas Narevicius. Measuring Franck–Condon factors of cycling transitions by laser-induced fluorescence, and modelling SWAP cooling of <sup>15</sup>NH.</p>
+            </div>
+          </li>
+          <li class="position">
+            <p class="position__when">2025 – present</p>
+            <div>
+              <h3 class="position__title">Relativistic atomic structure calculations</h3>
+              <p class="position__org">Research Assistant, IIT Tirupati</p>
+              <p class="position__desc">With Prof. Reetesh Kumar Gangwar. Energy levels, transition matrix elements and oscillator strengths using the Flexible Atomic Code (FAC).</p>
+            </div>
+          </li>
+        </ol>
+        <p class="more-link"><a class="btn" href="Next_Page.html">All four research projects</a></p>
+      </div>
+    </div>
+  </section>
 
+  <!-- ======================= Selected project ======================= -->
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="projects-title">Selected project</h2>
+        <p class="section__note">From my work at Bar-Ilan University, Israel.</p>
+      </div>
+      <div>
+        <h3 class="station__title">Simulation of ultracold atoms in a harmonic trap under sudden quenches</h3>
 
-<footer>
-  <div class="small">
-    © Rahul Das — updated as of <span id="lastUpdated"></span>
+        <figure class="figure" data-trap-host>
+          <div class="instrument">
+            <div class="instrument__head">
+              <p class="instrument__title">Trapped-atom cloud</p>
+              <div class="seg" role="tablist" aria-label="View">
+                <button type="button" role="tab" id="tab-sim" aria-controls="panel-sim" aria-selected="true">Live simulation</button>
+                <button type="button" role="tab" id="tab-vid" aria-controls="panel-vid" aria-selected="false" tabindex="-1">Video</button>
+              </div>
+            </div>
+
+            <div id="panel-sim" role="tabpanel" aria-labelledby="tab-sim">
+              <div class="instrument__view">
+                <canvas class="instrument__canvas" data-trap role="img" aria-label="Animated cloud of atoms in a harmonic trap, with a plot of the cloud width over time"></canvas>
+                <div class="instrument__readout" translate="no">
+                  t = <output data-ro="t">0.0</output> s<br>
+                  ω/ω<sub>0</sub> = <output data-ro="omega">1.00</output><br>
+                  σ/σ<sub>0</sub> = <output data-ro="sigma">1.00</output>
+                </div>
+              </div>
+              <div class="instrument__controls">
+                <button class="chip-btn" type="button" data-trap-quench aria-pressed="false"><span>Quench ω → 2ω</span></button>
+                <button class="chip-btn" type="button" data-trap-release aria-pressed="false"><span>Release trap</span></button>
+                <span class="spacer"></span>
+                <button class="chip-btn" type="button" data-trap-reset>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"/></svg>
+                  <span>Reload cloud</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="panel-vid" role="tabpanel" aria-labelledby="tab-vid" hidden>
+              <div class="yt" data-yt="VNcBVEtpqXA" data-title="Simulation of ultracold atoms in a harmonic trap">
+                <button type="button" aria-label="Play the video (loads YouTube)">
+                  <img src="https://i.ytimg.com/vi/VNcBVEtpqXA/hqdefault.jpg" alt="" loading="lazy">
+                  <span class="yt__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Play video</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <figcaption class="caption"><b>Fig. 2.</b> A small live illustration written for this page: non-interacting atoms in a two-dimensional isotropic harmonic trap, with time slowed down. Quenching ω → 2ω starts a breathing oscillation of the cloud at 2ω. Releasing the trap gives ballistic time-of-flight expansion. Red trace: simulated cloud width; dashed: analytic result.</figcaption>
+        </figure>
+
+        <div class="project-links">
+          <a class="btn" href="https://github.com/rahul20221111-ship-it/Maxwell_Boltmann_Simulation" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg>
+            Code on GitHub
+          </a>
+          <a class="btn" href="https://www.youtube.com/watch?v=VNcBVEtpqXA" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg>
+            Watch on YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Publications ======================= -->
+  <section class="section" id="publications" aria-labelledby="pub-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="pub-title">Publications</h2>
+        <p class="section__note">Papers under review, research reports and preprints.</p>
+      </div>
+      <div>
+        <h3 class="subhead">Under review</h3>
+        <ol class="refs">
+          <li class="ref">
+            <span class="ref__num">[1]</span>
+            <div>
+              <p class="ref__authors"><span class="me" translate="no">R. Das</span>, <span translate="no">I. Suresh</span>, and <span translate="no">R. K. Gangwar</span></p>
+              <p class="ref__title">Calculation of electron impact excitation cross sections and collisional radiative modeling of singly ionized Technetium (Tc II) for astrophysical modeling &amp; plasma spectroscopy</p>
+              <div class="ref__actions"><span class="status status--review">Under review</span></div>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subhead" id="reports">Research reports and preprints</h3>
+        <ol class="refs" start="2">
+          <li class="ref">
+            <span class="ref__num">[2]</span>
+            <div>
+              <p class="ref__authors"><span class="me" translate="no">R. Das</span> and <span translate="no">K. Gope</span></p>
+              <p class="ref__title">A Classical Perspective on Dissociative Electron Attachment in Ozone: Pedagogical Insights</p>
+              <p class="ref__venue">Zenodo preprint, v1 (2025). DOI: <a class="text-link doi" href="https://doi.org/10.5281/zenodo.16575140" target="_blank" rel="noopener" translate="no">10.5281/zenodo.16575140</a></p>
+              <div class="ref__actions">
+                <button class="chip-btn" type="button" data-bibtex="bib-ozone">Copy BibTeX</button>
+                <button class="chip-btn" type="button" data-copy="https://doi.org/10.5281/zenodo.16575140" data-copied="DOI link copied">Copy DOI link</button>
+              </div>
+            </div>
+          </li>
+          <li class="ref">
+            <span class="ref__num">[3]</span>
+            <div>
+              <p class="ref__authors"><span class="me" translate="no">R. Das</span> and <span translate="no">L. Khaykovich</span></p>
+              <p class="ref__title">Design and Characterization of Essential Components for a Magneto-Optical Trap</p>
+              <p class="ref__venue">Zenodo preprint, v2 (2025). DOI: <a class="text-link doi" href="https://doi.org/10.5281/zenodo.16758110" target="_blank" rel="noopener" translate="no">10.5281/zenodo.16758110</a></p>
+              <div class="ref__actions">
+                <button class="chip-btn" type="button" data-bibtex="bib-mot">Copy BibTeX</button>
+                <button class="chip-btn" type="button" data-copy="https://doi.org/10.5281/zenodo.16758110" data-copied="DOI link copied">Copy DOI link</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+<script type="text/plain" id="bib-ozone">
+@misc{das2025ozone,
+  author    = {Das, R. and Gope, K.},
+  title     = {A Classical Perspective on Dissociative Electron Attachment in Ozone: Pedagogical Insights},
+  year      = {2025},
+  publisher = {Zenodo},
+  note      = {Preprint, version 1},
+  doi       = {10.5281/zenodo.16575140}
+}
+</script>
+<script type="text/plain" id="bib-mot">
+@misc{das2025mot,
+  author    = {Das, R. and Khaykovich, L.},
+  title     = {Design and Characterization of Essential Components for a Magneto-Optical Trap},
+  year      = {2025},
+  publisher = {Zenodo},
+  note      = {Preprint, version 2},
+  doi       = {10.5281/zenodo.16758110}
+}
+</script>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Review & scholarly contributions ======================= -->
+  <section class="section" id="contributions" aria-labelledby="contrib-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="contrib-title">Review and scholarly contributions</h2>
+        <p class="section__note">Errors found and reported in standard references, and accepted by their maintainers.</p>
+      </div>
+      <div>
+        <ul class="errata">
+          <li class="erratum">
+            <h3 class="erratum__title">NIST Atomic Spectra Database correction</h3>
+            <p>During relativistic structure calculations for Tc II, identified an LS term-designation error in the <a class="text-link" href="https://physics.nist.gov/asd" target="_blank" rel="noopener">NIST Atomic Spectra Database</a>. The correction was reviewed and accepted by <a class="text-link" href="https://scholar.google.com/citations?user=rSymaggAAAAJ&amp;hl=en" target="_blank" rel="noopener">Dr. Yuri Ralchenko</a> (NIST) for inclusion in a forthcoming database revision (2026).</p>
+            <div class="track">
+              <div class="track__step"><b>Reported</b><time datetime="2026-06-28">28 June 2026</time></div>
+              <div class="track__line" aria-hidden="true"></div>
+              <div class="track__step"><b>Accepted</b><time datetime="2026-06-30">30 June 2026</time></div>
+            </div>
+          </li>
+          <li class="erratum">
+            <h3 class="erratum__title">Editorial inconsistency in a standard quantum mechanics textbook</h3>
+            <p>Identified an additional multiplicative factor in the radial wavefunction expression for the hydrogen atom in the South Asia edition of <strong>David J. Griffiths and Darrell F. Schroeter, <i>Introduction to Quantum Mechanics</i></strong> (3rd ed., Cambridge University Press, ISBN: <a class="text-link" href="https://www.bookfinder.com/search/?isbn=9781108791106" target="_blank" rel="noopener" translate="no">978-1-108-79110-6</a>).</p>
+            <p><strong>The discrepancy has been formally acknowledged by the publisher and is being corrected in subsequent printings.</strong></p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CV, documents, profiles ======================= -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="contact-title">CV and contact</h2>
+        <p class="section__note">Happy to hear about PhD positions and collaborations in AMO physics.</p>
+      </div>
+      <div class="linkgrid">
+        <section aria-labelledby="docs-title">
+          <h3 id="docs-title">Documents and email</h3>
+          <div class="linkrow" id="cv">
+            <span class="linkrow__label">Academic CV</span>
+            <a class="linkrow__value" href="cv.pdf" target="_blank" rel="noopener"><span>Download PDF</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg></a>
+          </div>
+          <div class="linkrow" id="courses">
+            <span class="linkrow__label">List of courses</span>
+            <a class="linkrow__value" href="排序后的成绩单.pdf" target="_blank" rel="noopener"><span>Download PDF</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg></a>
+          </div>
+          <div class="linkrow linkrow--stack">
+            <span class="linkrow__label">Email</span>
+            <span class="linkrow__value">
+              <a class="text-link" href="mailto:rahul_20221111@students.iisertirupati.ac.in" translate="no"><span class="email">rahul_20221111@<wbr>students.iisertirupati.ac.in</span></a>
+              <button class="copy-btn" type="button" data-copy="rahul_20221111@students.iisertirupati.ac.in" data-copied="Email address copied" aria-label="Copy email address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>
+              </button>
+            </span>
+          </div>
+        </section>
+
+        <section aria-labelledby="profiles-title" id="quick-info">
+          <h3 id="profiles-title">Academic profiles</h3>
+          <div class="linkrow">
+            <span class="linkrow__label">ORCID</span>
+            <a class="linkrow__value" href="https://orcid.org/0009-0001-7070-9029" target="_blank" rel="noopener" translate="no"><span>0009-0001-7070-9029</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+          </div>
+          <div class="linkrow">
+            <span class="linkrow__label">Google Scholar</span>
+            <a class="linkrow__value" href="https://scholar.google.com/citations?user=RLBk-zsAAAAJ&amp;hl=en&amp;authuser=1" target="_blank" rel="noopener"><span>Scholar profile</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+          </div>
+          <div class="linkrow">
+            <span class="linkrow__label">ResearchGate</span>
+            <a class="linkrow__value" href="https://www.researchgate.net/profile/Rahul-Das-52" target="_blank" rel="noopener"><span>ResearchGate profile</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+          </div>
+          <div class="linkrow">
+            <span class="linkrow__label">GitHub</span>
+            <a class="linkrow__value" href="https://github.com/rahul20221111-ship-it" target="_blank" rel="noopener" translate="no"><span>rahul20221111-ship-it</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= Support ======================= -->
+  <section class="section" id="support" aria-labelledby="support-title">
+    <div class="wrap split">
+      <div class="section__head">
+        <h2 class="section__title" id="support-title">With support from</h2>
+      </div>
+      <ul class="supporters">
+        <li class="supporter">
+          <img src="IISER_Tirupati_logo.png" alt="IISER Tirupati" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <span class="supporter__name">IISER Tirupati</span>
+        </li>
+        <li class="supporter">
+          <img src="ISF.jpg" alt="Israel Science Foundation" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <span class="supporter__name">Israel Science Foundation</span>
+        </li>
+        <li class="supporter">
+          <img src="Alexander_Von_Humbolt.png" alt="Alexander von Humboldt Foundation" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <span class="supporter__name">Alexander von Humboldt Foundation</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>© <span translate="no">Rahul Das</span>. Last updated <time data-last-updated></time>.</p>
+    <p class="footer__colophon">Set in Computer Modern, the typeface of LaTeX. Accent colour: 336 nm, the A–X line used to laser-cool NH, drawn in violet.</p>
   </div>
 </footer>
 
-  <!-- Optional small JS to smooth-scroll internal links -->
-  <script>
-    (function(){
-      document.querySelectorAll('a[href^="#"]').forEach(function(link){
-        link.addEventListener('click', function(e){
-          var target = document.querySelector(this.getAttribute('href'));
-          if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
-        });
-      });
-    })();
-  </script>
-<script>
-  const date = new Date();
-  const day   = String(date.getDate()).padStart(2, '0');
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const year  = date.getFullYear();
-
-  document.getElementById("lastUpdated").textContent = `${day}-${month}-${year}`;
-</script>
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/mark.js/dist/mark.min.js"></script>
-
-<script>
-
-let currentIndex = 0;
-let results = [];
-let lastSearch = "";
-
-const instance = new Mark(document.body);
-
-function searchPage() {
-
-  const keyword =
-    document.getElementById("searchBox")
-    .value
-    .trim();
-
-  if(!keyword) return;
-
-  lastSearch = keyword;
-
-  instance.unmark({
-
-    done: function() {
-
-      instance.mark(keyword, {
-
-        separateWordSearch: false,
-
-        className: "search-highlight",
-
-        done: function() {
-
-          results =
-            document.querySelectorAll(".search-highlight");
-
-          document.getElementById("searchCount")
-            .textContent =
-            results.length + " matches found";
-
-          currentIndex = 0;
-
-          if(results.length > 0) {
-            jumpToResult(currentIndex);
-          }
-
-        }
-
-      });
-
-    }
-
-  });
-
-}
-
-function jumpToResult(index) {
-
-  results[index].scrollIntoView({
-    behavior: "smooth",
-    block: "center"
-  });
-
-  results[index].style.background = "orange";
-
-  setTimeout(() => {
-    results[index].style.background = "yellow";
-  }, 700);
-
-}
-
-function nextMatch() {
-
-  if(results.length === 0) return;
-
-  currentIndex++;
-
-  if(currentIndex >= results.length) {
-    currentIndex = 0;
-  }
-
-  jumpToResult(currentIndex);
-
-}
-
-function handleSearchKey(event) {
-
-  if(event.key === "Enter") {
-
-    const keyword =
-      document.getElementById("searchBox")
-      .value
-      .trim();
-
-    if(keyword !== lastSearch) {
-
-      searchPage();
-
-    } else {
-
-      nextMatch();
-
-    }
-
-  }
-
-}
-
-</script>
-
-<button id="backToTop">⬆ Back to Top</button>
-
-<script>
-  const btn = document.getElementById("backToTop");
-
-  window.addEventListener("scroll", () => {
-
-    if (window.scrollY > 200) {
-      btn.style.display = "block";
-    } else {
-      btn.style.display = "none";
-    }
-
-  });
-
-  btn.addEventListener("click", () => {
-
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-
-  });
-</script>
+<button class="to-top" type="button" aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="23"/></svg>
+  <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+</button>
 
 </body>
 </html>
